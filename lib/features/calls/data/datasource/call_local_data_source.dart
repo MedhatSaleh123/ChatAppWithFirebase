@@ -1,0 +1,16 @@
+final List items = [
+  {"image": "assets/all/Group 379.png", "name": "Team Align"},
+  {"image": "assets/all/Rectangle 1092 (4).png", "name": "Jhon Abraham"},
+  {"image": "assets/all/Rectangle 1092 (1).png", "name": "Sabila Sayma"},
+  {"image": "assets/all/Rectangle 1092 (2).png", "name": "Alex Linderson"},
+  {"image": "assets/all/Rectangle 1092 (3).png", "name": "Jhon Abraham"},
+  {"image": "assets/all/Rectangle 1092 (5).png", "name": "Johan Borino"},
+  {"image": "assets/all/Group 379.png", "name": "Team Align"},
+  {"image": "assets/all/Group 379.png", "name": "Team Align"},
+  {"image": "assets/all/Rectangle 1092 (4).png", "name": "Jhon Abraham"},
+  {"image": "assets/all/Rectangle 1092 (1).png", "name": "Sabila Sayma"},
+  {"image": "assets/all/Rectangle 1092 (2).png", "name": "Alex Linderson"},
+  {"image": "assets/all/Rectangle 1092 (3).png", "name": "Jhon Abraham"},
+  {"image": "assets/all/Rectangle 1092 (5).png", "name": "Johan Borino"},
+  {"image": "assets/all/Group 379.png", "name": "Team Align"},
+];
